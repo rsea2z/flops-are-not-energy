@@ -1,0 +1,567 @@
+{
+  "summary": {
+    "laptop_cpu": {
+      "n": 49,
+      "families": 18,
+      "n_censored_reps_gt0_any": 10,
+      "p1_loo_mape": 213.6996953009087,
+      "p2_loo_mape": 185.77590739054187,
+      "p3_loo_mape": 155.96785053298933,
+      "p4_loo_mape": 255.72465648849482,
+      "p2_lokf_mape": 224.34040785506411,
+      "p3_lokf_mape": 205.28011473045623,
+      "p1_loo_logrmse": 1.42307442158433,
+      "p2_loo_logrmse": 1.2348810961297632,
+      "p3_loo_logrmse": 1.192434815256332,
+      "p4_loo_logrmse": 1.526211136864781,
+      "p2_lokf_logrmse": 1.3161109639814463,
+      "p3_lokf_logrmse": 1.3165905712643635,
+      "p2_mult_factor_lokf": 3.7288913489072826,
+      "p3_mult_factor_lokf": 3.7306801812896553,
+      "p2_mult_factor_loo": 3.437969708496832,
+      "p3_mult_factor_loo": 3.295094394211697,
+      "p2_loo_med_ape": 64.39000299897789,
+      "p3_loo_med_ape": 67.75882650841984,
+      "p2_loo_p90_ape": 537.1732732454934,
+      "p3_loo_p90_ape": 328.79400218325594,
+      "p2_exp": 0.6641479998804881,
+      "p3_b1": 0.548032468540944,
+      "p3_b2": 0.2734999108043383,
+      "exp_ci": [
+        0.41417546793916393,
+        0.9094337336833901
+      ],
+      "delta23": -7.4849235223943715,
+      "delta23_ci": [
+        -64.76979331909071,
+        46.33936351339876
+      ],
+      "inter_mape": 180.09727659463067,
+      "p3_lokf_mape_cv": 205.28011473045623,
+      "inter_boot_ci": [
+        -79.69040749471618,
+        13.287770465877244
+      ],
+      "p2_loo_floor5": 181.79546880637076,
+      "p3_loo_floor5": 148.90443581613192,
+      "min_energy": 3.791414059242339e-09
+    },
+    "a6000_gpu": {
+      "n": 48,
+      "families": 18,
+      "n_censored_reps_gt0_any": 17,
+      "p1_loo_mape": 1007.7446183270654,
+      "p2_loo_mape": 279.4915311028296,
+      "p3_loo_mape": 302.8801907551371,
+      "p4_loo_mape": 416.32471507538884,
+      "p2_lokf_mape": 340.03626843190557,
+      "p3_lokf_mape": 376.0231339242091,
+      "p1_loo_logrmse": 1.967237826858577,
+      "p2_loo_logrmse": 1.579750597391037,
+      "p3_loo_logrmse": 1.5861268735036909,
+      "p4_loo_logrmse": 1.9617558326328495,
+      "p2_lokf_logrmse": 1.6622459909965006,
+      "p3_lokf_logrmse": 1.679558860775985,
+      "p2_mult_factor_lokf": 5.2711364844206,
+      "p3_mult_factor_lokf": 5.3631895359265345,
+      "p2_mult_factor_loo": 4.853745123572318,
+      "p3_mult_factor_loo": 4.884792821817146,
+      "p2_loo_med_ape": 84.81635730290235,
+      "p3_loo_med_ape": 76.98550446354287,
+      "p2_loo_p90_ape": 560.1118315500187,
+      "p3_loo_p90_ape": 500.91885505804737,
+      "p2_exp": 0.7637718277159624,
+      "p3_b1": 0.662574441569649,
+      "p3_b2": 0.27365242338357626,
+      "exp_ci": [
+        0.5531052962100651,
+        1.0100261709987448
+      ],
+      "delta23": 72.2255925306608,
+      "delta23_ci": [
+        -56.55423106817552,
+        299.05056385114585
+      ],
+      "inter_mape": 424.8574073833598,
+      "p3_lokf_mape_cv": 376.0231339242091,
+      "inter_boot_ci": [
+        -6.453670927014485,
+        263.70330020102864
+      ],
+      "p2_loo_floor5": 234.78952314774367,
+      "p3_loo_floor5": 271.73150911381015,
+      "min_energy": 1.2125154525155155e-10
+    },
+    "a6000_gpu2": {
+      "n": 50,
+      "families": 18,
+      "n_censored_reps_gt0_any": 13,
+      "p1_loo_mape": 578.9700955171442,
+      "p2_loo_mape": 213.88388861151492,
+      "p3_loo_mape": 170.81754896285577,
+      "p4_loo_mape": 196.80317794223373,
+      "p2_lokf_mape": 285.32631987932956,
+      "p3_lokf_mape": 230.61000660919743,
+      "p1_loo_logrmse": 1.7662765941942828,
+      "p2_loo_logrmse": 1.53737447419043,
+      "p3_loo_logrmse": 1.4753906466113054,
+      "p4_loo_logrmse": 1.752489125921264,
+      "p2_lokf_logrmse": 1.6679593015012562,
+      "p3_lokf_logrmse": 1.6089879878024576,
+      "p2_mult_factor_lokf": 5.3013383179416325,
+      "p3_mult_factor_lokf": 4.99775088284633,
+      "p2_mult_factor_loo": 4.652359332189371,
+      "p3_mult_factor_loo": 4.372743636806247,
+      "p2_loo_med_ape": 85.25147249652525,
+      "p3_loo_med_ape": 82.93910127129848,
+      "p2_loo_p90_ape": 472.1122521199824,
+      "p3_loo_p90_ape": 355.5154573525702,
+      "p2_exp": 0.723775461656144,
+      "p3_b1": 0.5725025966154074,
+      "p3_b2": 0.4080510558121403,
+      "exp_ci": [
+        0.4834416520876027,
+        0.9798969815340896
+      ],
+      "delta23": -40.190023829273066,
+      "delta23_ci": [
+        -100.49286241051739,
+        8.081879342126989
+      ],
+      "inter_mape": 286.35059633585206,
+      "p3_lokf_mape_cv": 230.61000660919743,
+      "inter_boot_ci": [
+        -25.139330677588987,
+        85.29114346957337
+      ],
+      "p2_loo_floor5": 211.12674707309327,
+      "p3_loo_floor5": 166.22301809532414,
+      "min_energy": 3.6131713170554735e-10
+    },
+    "gpu_4090": {
+      "n": 53,
+      "families": 18,
+      "n_censored_reps_gt0_any": 5,
+      "p1_loo_mape": 304.33369085300626,
+      "p2_loo_mape": 320.15907558206226,
+      "p3_loo_mape": 315.380279757147,
+      "p4_loo_mape": 399.5153715813423,
+      "p2_lokf_mape": 385.9202821206547,
+      "p3_lokf_mape": 385.9523307739498,
+      "p1_loo_logrmse": 1.5375583697885231,
+      "p2_loo_logrmse": 1.4033994238681438,
+      "p3_loo_logrmse": 1.3995932873277999,
+      "p4_loo_logrmse": 1.744082646052839,
+      "p2_lokf_logrmse": 1.4778366763255542,
+      "p3_lokf_logrmse": 1.5015569809339004,
+      "p2_mult_factor_lokf": 4.38345258954361,
+      "p3_mult_factor_lokf": 4.488672409824725,
+      "p2_mult_factor_loo": 4.069008768088363,
+      "p3_mult_factor_loo": 4.0535510009802405,
+      "p2_loo_med_ape": 76.35268912294445,
+      "p3_loo_med_ape": 74.34620711003423,
+      "p2_loo_p90_ape": 305.4130763052622,
+      "p3_loo_p90_ape": 364.4310377621562,
+      "p2_exp": 0.690585484636384,
+      "p3_b1": 0.6085470582243677,
+      "p3_b2": 0.19710943730160516,
+      "exp_ci": [
+        0.5458925991573987,
+        0.8856885438695968
+      ],
+      "delta23": 25.0743834792397,
+      "delta23_ci": [
+        -12.290983914172156,
+        76.23636058438025
+      ],
+      "inter_mape": 756.4832008228466,
+      "p3_lokf_mape_cv": 385.9523307739498,
+      "inter_boot_ci": [
+        -31.886543483637514,
+        302.12692606831604
+      ],
+      "p2_loo_floor5": 148.3673476675008,
+      "p3_loo_floor5": 152.9396149654998,
+      "min_energy": 7.312146108743179e-11
+    }
+  },
+  "exclusions": {
+    "laptop_cpu": {
+      "n_raw_unique": 49,
+      "n_excluded": 0,
+      "n_retained": 49,
+      "excluded": []
+    },
+    "a6000_gpu": {
+      "n_raw_unique": 53,
+      "n_excluded": 5,
+      "n_retained": 48,
+      "excluded": [
+        {
+          "kernel": "matmul",
+          "n": 64,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "matvec",
+          "n": 512,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "dct",
+          "n": 4096,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "dct",
+          "n": 16384,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "conv2d",
+          "n": 128,
+          "kern": 3.0,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        }
+      ]
+    },
+    "a6000_gpu2": {
+      "n_raw_unique": 59,
+      "n_excluded": 9,
+      "n_retained": 50,
+      "excluded": [
+        {
+          "kernel": "fft",
+          "n": 1024,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 2048,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 524288,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 256,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 256.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "matmul",
+          "n": 64,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "matvec",
+          "n": 512,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "dct",
+          "n": 4096,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "dct",
+          "n": 16384,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "conv2d",
+          "n": 128,
+          "kern": 3.0,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        }
+      ]
+    },
+    "gpu_4090": {
+      "n_raw_unique": 59,
+      "n_excluded": 6,
+      "n_retained": 53,
+      "excluded": [
+        {
+          "kernel": "fft",
+          "n": 1024,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 2048,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 4096,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 512.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 256,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 256.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "fft",
+          "n": 512,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": NaN,
+          "hop": NaN,
+          "batch": 256.0,
+          "deg": NaN,
+          "lag": NaN
+        },
+        {
+          "kernel": "stft",
+          "n": 262144,
+          "kern": NaN,
+          "taps": NaN,
+          "stride": NaN,
+          "channels": NaN,
+          "frame": 256.0,
+          "hop": 128.0,
+          "batch": NaN,
+          "deg": NaN,
+          "lag": NaN
+        }
+      ]
+    }
+  },
+  "merged_matches": {
+    "laptop_cpu": [
+      true,
+      49,
+      49
+    ],
+    "a6000_gpu": [
+      true,
+      48,
+      48
+    ],
+    "a6000_gpu2": [
+      true,
+      50,
+      50
+    ],
+    "gpu_4090": [
+      true,
+      53,
+      53
+    ]
+  },
+  "matched": {
+    "n_matched_configs": 37,
+    "matched_families": [
+      "beam",
+      "conv1d",
+      "conv2d",
+      "corr",
+      "cumsum",
+      "dct",
+      "dot",
+      "fir",
+      "matmul",
+      "matvec",
+      "medfilt",
+      "polyval",
+      "reduce",
+      "sort",
+      "sparse",
+      "stft",
+      "vadd"
+    ],
+    "platforms": {
+      "laptop_cpu": {
+        "n": 37,
+        "families": 17,
+        "p2_lokf": 198.2374304342795,
+        "p3_lokf": 169.48046795939732,
+        "delta23": -17.928712683653938,
+        "delta23_ci": [
+          -84.18206463917048,
+          43.58541101943041
+        ]
+      },
+      "a6000_gpu": {
+        "n": 37,
+        "families": 17,
+        "p2_lokf": 285.40830917966014,
+        "p3_lokf": 366.955899657986,
+        "delta23": 90.88867040453897,
+        "delta23_ci": [
+          -62.08620780058566,
+          360.9273361254038
+        ]
+      },
+      "a6000_gpu2": {
+        "n": 37,
+        "families": 17,
+        "p2_lokf": 319.95332141028507,
+        "p3_lokf": 257.3426234962588,
+        "delta23": -55.470832333711925,
+        "delta23_ci": [
+          -134.24771287181903,
+          9.388697853091069
+        ]
+      },
+      "gpu_4090": {
+        "n": 37,
+        "families": 17,
+        "p2_lokf": 186.63430890486148,
+        "p3_lokf": 199.67049673738993,
+        "delta23": 28.518981277773264,
+        "delta23_ci": [
+          -13.682002989707343,
+          86.34120219736407
+        ]
+      }
+    }
+  }
+}

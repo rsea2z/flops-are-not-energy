@@ -1,0 +1,6 @@
+kernel,n,channels,taps,lag,stride,kern,batch,frame,hop,deg,j_per_sample_median,_cens,platform
+matmul,64,,,,,,,,,,0.0,1.0,a6000_gpu
+matvec,512,,,,,,,,,,0.0,0.6666666666666666,a6000_gpu
+dct,4096,,,,,,,,,,0.0,1.0,a6000_gpu
+dct,16384,,,,,,,,,,0.0,0.5555555555555556,a6000_gpu
+conv2d,128,,,,,3.0,,,,,0.0,0.6666666666666666,a6000_gpu

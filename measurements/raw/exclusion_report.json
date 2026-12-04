@@ -1,0 +1,26 @@
+{
+  "laptop_cpu": {
+    "unique": 49,
+    "excluded": 0,
+    "retained": 49,
+    "matches_released": true
+  },
+  "a6000_gpu": {
+    "unique": 53,
+    "excluded": 5,
+    "retained": 48,
+    "matches_released": true
+  },
+  "a6000_gpu2": {
+    "unique": 59,
+    "excluded": 9,
+    "retained": 50,
+    "matches_released": true
+  },
+  "gpu_4090": {
+    "unique": 59,
+    "excluded": 6,
+    "retained": 53,
+    "matches_released": true
+  }
+}

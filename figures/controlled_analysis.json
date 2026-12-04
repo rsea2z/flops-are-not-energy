@@ -1,0 +1,510 @@
+{
+  "a6000_gpu": {
+    "platform": "a6000_gpu",
+    "sessions": [
+      {
+        "session": 1,
+        "n_configs": 14,
+        "median_cv_pct": 5.24670110904372,
+        "sm_clock_range_mhz": [
+          1725.0,
+          1905.0
+        ],
+        "mem_clock_median_mhz": 7601.0,
+        "temp_range_c": [
+          58.0,
+          66.0
+        ],
+        "power_limit_w": 300.0,
+        "p2_slope": 0.8262980917854151,
+        "p2_loo": {
+          "mape": 154.17934882940315,
+          "medmult": 2.150310142308845,
+          "logrmse": 1.3168177405762855
+        },
+        "p3_loo": {
+          "mape": 198.0993746363507,
+          "medmult": 2.5702194207356586,
+          "logrmse": 1.4857893165975884
+        },
+        "hw_dram_loo": {
+          "mape": 537.446977489427,
+          "medmult": 2.418821004025493,
+          "logrmse": 1.9049660714377668
+        },
+        "hw_time_dram_loo": {
+          "mape": 33.67605603221046,
+          "medmult": 1.2243121322459631,
+          "logrmse": 0.40273487656146095
+        }
+      },
+      {
+        "session": 2,
+        "n_configs": 14,
+        "median_cv_pct": 7.9914229936494054,
+        "sm_clock_range_mhz": [
+          1710.0,
+          1905.0
+        ],
+        "mem_clock_median_mhz": 7601.0,
+        "temp_range_c": [
+          59.0,
+          67.0
+        ],
+        "power_limit_w": 300.0,
+        "p2_slope": 0.8431643795236171,
+        "p2_loo": {
+          "mape": 148.77656670288374,
+          "medmult": 2.0860998101706283,
+          "logrmse": 1.337166652717211
+        },
+        "p3_loo": {
+          "mape": 193.8421210789566,
+          "medmult": 2.5061632353006313,
+          "logrmse": 1.5014319333267465
+        },
+        "hw_dram_loo": {
+          "mape": 544.0786435468281,
+          "medmult": 2.3402024276126037,
+          "logrmse": 1.9169502272510457
+        },
+        "hw_time_dram_loo": {
+          "mape": 27.033343729296295,
+          "medmult": 1.1642420710800323,
+          "logrmse": 0.3308365286496127
+        }
+      },
+      {
+        "session": 3,
+        "n_configs": 14,
+        "median_cv_pct": 2.4948511356124152,
+        "sm_clock_range_mhz": [
+          1710.0,
+          1905.0
+        ],
+        "mem_clock_median_mhz": 7601.0,
+        "temp_range_c": [
+          59.0,
+          67.0
+        ],
+        "power_limit_w": 300.0,
+        "p2_slope": 0.8381157622557311,
+        "p2_loo": {
+          "mape": 148.37514791144025,
+          "medmult": 2.062583640375112,
+          "logrmse": 1.3412194636770538
+        },
+        "p3_loo": {
+          "mape": 193.33704726717878,
+          "medmult": 2.4858779525075367,
+          "logrmse": 1.5068286381165987
+        },
+        "hw_dram_loo": {
+          "mape": 552.3350204516964,
+          "medmult": 2.3714049931219834,
+          "logrmse": 1.92327710860072
+        },
+        "hw_time_dram_loo": {
+          "mape": 26.184145684901303,
+          "medmult": 1.1659795487906655,
+          "logrmse": 0.32034308266849065
+        }
+      }
+    ],
+    "inter_session_median_cv_pct": 9.322209607019706,
+    "pooled_3sess_models_loo": {
+      "P2_flop_only": {
+        "mape": 148.6086019156728,
+        "medmult": 2.0764291356336195,
+        "logrmse": 1.339388525400876
+      },
+      "P3_flop_plus_analytic_bytes": {
+        "mape": 193.57611724955794,
+        "medmult": 2.4907445696535495,
+        "logrmse": 1.5050676610374147
+      },
+      "H1_flop_plus_nvml_dram_bytes": {
+        "mape": 546.5514103878619,
+        "medmult": 2.3481266286213476,
+        "logrmse": 1.9194230426559977
+      },
+      "H2_nvml_runtime_plus_dram_util": {
+        "mape": 26.7465557149469,
+        "medmult": 1.1783214615196071,
+        "logrmse": 0.32456241971836725
+      }
+    },
+    "kernel_dram_telemetry": [
+      {
+        "kernel": "beamform",
+        "ai": 0.2424242424242424,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 7.47376028500225e-08
+      },
+      {
+        "kernel": "cumsum",
+        "ai": 0.0625,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 4.156310542865129e-09
+      },
+      {
+        "kernel": "vadd",
+        "ai": 0.0625,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 3.860593677354261e-09
+      },
+      {
+        "kernel": "reduce",
+        "ai": 0.125,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 2.2153420507799678e-09
+      },
+      {
+        "kernel": "sort",
+        "ai": 5.0,
+        "mem_util_pct_median": 96.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.005888775235657e-07
+      },
+      {
+        "kernel": "dot",
+        "ai": 0.125,
+        "mem_util_pct_median": 90.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 5.0156378300271645e-09
+      },
+      {
+        "kernel": "sparse",
+        "ai": 0.1999615182574489,
+        "mem_util_pct_median": 85.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 4.454204028614417e-07
+      },
+      {
+        "kernel": "polyval",
+        "ai": 7.999008301659378,
+        "mem_util_pct_median": 64.0,
+        "gpu_util_pct_median": 78.0,
+        "j_per_sample_median": 5.181764723602381e-07
+      },
+      {
+        "kernel": "stft",
+        "ai": 1.4285465136558653,
+        "mem_util_pct_median": 51.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 4.268806102051617e-08
+      },
+      {
+        "kernel": "medfilt",
+        "ai": 1.7335213969141896,
+        "mem_util_pct_median": 33.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 2.0730575118663472e-06
+      },
+      {
+        "kernel": "conv1d",
+        "ai": 0.2461536186128799,
+        "mem_util_pct_median": 12.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 4.191858614448011e-08
+      },
+      {
+        "kernel": "fir",
+        "ai": 31.99609422677896,
+        "mem_util_pct_median": 3.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.5410284504868897e-07
+      },
+      {
+        "kernel": "corr",
+        "ai": 63.96881103515625,
+        "mem_util_pct_median": 0.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.739901200449488e-05
+      },
+      {
+        "kernel": "matmul",
+        "ai": 42.66666666666666,
+        "mem_util_pct_median": 0.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.7621284418369917e-07
+      }
+    ],
+    "actionable_layout_opt": {
+      "rounds": 12,
+      "n_elements": 134217728,
+      "max_rel_output_diff": 0.0,
+      "ratio_strided_over_contig_median": 2.2249664376747047,
+      "ratio_ci95": [
+        2.1829814838396766,
+        2.285121467408913
+      ],
+      "energy_saving_pct_median": 55.0510261674569,
+      "energy_saving_pct_ci95": [
+        54.189954461513324,
+        56.235005153615795
+      ],
+      "all_rounds_gt_1": true,
+      "contig_dram_util_median": 100.0,
+      "strided_dram_util_median": 100.0
+    }
+  },
+  "gpu_4090": {
+    "platform": "gpu_4090",
+    "sessions": [
+      {
+        "session": 1,
+        "n_configs": 14,
+        "median_cv_pct": 5.76090196250972,
+        "sm_clock_range_mhz": [
+          2520.0,
+          2670.0
+        ],
+        "mem_clock_median_mhz": 10251.0,
+        "temp_range_c": [
+          46.0,
+          64.0
+        ],
+        "power_limit_w": 450.0,
+        "p2_slope": 0.8487192595246875,
+        "p2_loo": {
+          "mape": 178.99456274392426,
+          "medmult": 2.45577699934003,
+          "logrmse": 1.179336017776853
+        },
+        "p3_loo": {
+          "mape": 235.66067093730513,
+          "medmult": 3.043121915534644,
+          "logrmse": 1.3008312711699554
+        },
+        "hw_dram_loo": {
+          "mape": 188.46614146259603,
+          "medmult": 2.5992978916738485,
+          "logrmse": 1.2561910145860606
+        },
+        "hw_time_dram_loo": {
+          "mape": 50.43683667439068,
+          "medmult": 1.511795951532639,
+          "logrmse": 0.6032704644126847
+        }
+      },
+      {
+        "session": 2,
+        "n_configs": 14,
+        "median_cv_pct": 20.890768382587982,
+        "sm_clock_range_mhz": [
+          2640.0,
+          2670.0
+        ],
+        "mem_clock_median_mhz": 10251.0,
+        "temp_range_c": [
+          48.0,
+          67.0
+        ],
+        "power_limit_w": 450.0,
+        "p2_slope": 0.9578808835944123,
+        "p2_loo": {
+          "mape": 178.60326487763322,
+          "medmult": 2.7916467570558234,
+          "logrmse": 1.2845353873990362
+        },
+        "p3_loo": {
+          "mape": 240.6740021857046,
+          "medmult": 3.2242144103029218,
+          "logrmse": 1.335104222269229
+        },
+        "hw_dram_loo": {
+          "mape": 49.553937153902424,
+          "medmult": 1.431963847799262,
+          "logrmse": 0.5375486278878914
+        },
+        "hw_time_dram_loo": {
+          "mape": 23.604545184547028,
+          "medmult": 1.2480144354860438,
+          "logrmse": 0.28748211465516965
+        }
+      },
+      {
+        "session": 3,
+        "n_configs": 10,
+        "median_cv_pct": 22.506905190319294,
+        "sm_clock_range_mhz": [
+          2625.0,
+          2655.0
+        ],
+        "mem_clock_median_mhz": 10251.0,
+        "temp_range_c": [
+          51.0,
+          68.0
+        ],
+        "power_limit_w": 450.0,
+        "p2_slope": 0.8664136180518187,
+        "p2_loo": {
+          "mape": 264.14190382582774,
+          "medmult": 3.3603859700147076,
+          "logrmse": 1.4612919402986162
+        },
+        "p3_loo": {
+          "mape": 228.71649932844448,
+          "medmult": 3.3757215167761405,
+          "logrmse": 1.5635616403667452
+        },
+        "hw_dram_loo": {
+          "mape": 187.59802478604428,
+          "medmult": 2.5151645372700853,
+          "logrmse": 6.465534282307925
+        },
+        "hw_time_dram_loo": {
+          "mape": 150.4939995843275,
+          "medmult": 2.051399314436315,
+          "logrmse": 1.0530264460642311
+        }
+      }
+    ],
+    "inter_session_median_cv_pct": 72.02077922676881,
+    "pooled_3sess_models_loo": {
+      "P2_flop_only": {
+        "mape": 152.18983367562228,
+        "medmult": 2.6249178035144767,
+        "logrmse": 1.242217722384985
+      },
+      "P3_flop_plus_analytic_bytes": {
+        "mape": 190.88121614109625,
+        "medmult": 3.1572658124364437,
+        "logrmse": 1.285341113163514
+      },
+      "H1_flop_plus_nvml_dram_bytes": {
+        "mape": 125.16167852821958,
+        "medmult": 1.9957840946830818,
+        "logrmse": 4.266459107865795
+      },
+      "H2_nvml_runtime_plus_dram_util": {
+        "mape": 41.36774627330863,
+        "medmult": 1.340722779802041,
+        "logrmse": 0.5271482380217895
+      }
+    },
+    "kernel_dram_telemetry": [
+      {
+        "kernel": "vadd",
+        "ai": 0.0625,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 2.6848740697892995e-09
+      },
+      {
+        "kernel": "reduce",
+        "ai": 0.125,
+        "mem_util_pct_median": 100.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.4164236564966599e-09
+      },
+      {
+        "kernel": "medfilt",
+        "ai": 1.7335213969141896,
+        "mem_util_pct_median": 53.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.568291360075016e-06
+      },
+      {
+        "kernel": "stft",
+        "ai": 1.4285465136558653,
+        "mem_util_pct_median": 47.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.6488742135987824e-08
+      },
+      {
+        "kernel": "cumsum",
+        "ai": 0.0625,
+        "mem_util_pct_median": 36.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.3085289765271422e-09
+      },
+      {
+        "kernel": "sort",
+        "ai": 5.0,
+        "mem_util_pct_median": 35.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 3.717175609050853e-08
+      },
+      {
+        "kernel": "sparse",
+        "ai": 0.1999615182574489,
+        "mem_util_pct_median": 34.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.362892816585671e-07
+      },
+      {
+        "kernel": "polyval",
+        "ai": 7.999008301659378,
+        "mem_util_pct_median": 15.5,
+        "gpu_util_pct_median": 53.0,
+        "j_per_sample_median": 6.142349839676658e-07
+      },
+      {
+        "kernel": "corr",
+        "ai": 63.96881103515625,
+        "mem_util_pct_median": 11.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 4.198121891596919e-06
+      },
+      {
+        "kernel": "matmul",
+        "ai": 42.66666666666666,
+        "mem_util_pct_median": 11.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.3034900301260788e-07
+      },
+      {
+        "kernel": "fir",
+        "ai": 31.99609422677896,
+        "mem_util_pct_median": 10.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 8.459931684327209e-07
+      },
+      {
+        "kernel": "dot",
+        "ai": 0.125,
+        "mem_util_pct_median": 10.0,
+        "gpu_util_pct_median": 91.0,
+        "j_per_sample_median": 2.1219042552758076e-09
+      },
+      {
+        "kernel": "beamform",
+        "ai": 0.2424242424242424,
+        "mem_util_pct_median": 2.0,
+        "gpu_util_pct_median": 55.0,
+        "j_per_sample_median": 2.0275623731081275e-08
+      },
+      {
+        "kernel": "conv1d",
+        "ai": 0.2461536186128799,
+        "mem_util_pct_median": 0.0,
+        "gpu_util_pct_median": 100.0,
+        "j_per_sample_median": 1.846136124745645e-08
+      }
+    ],
+    "actionable_layout_opt": {
+      "rounds": 12,
+      "n_elements": 134217728,
+      "max_rel_output_diff": 0.0,
+      "ratio_strided_over_contig_median": 2.1784049113169135,
+      "ratio_ci95": [
+        2.1329545545085846,
+        2.210654371079911
+      ],
+      "energy_saving_pct_median": 54.09439498351876,
+      "energy_saving_pct_ci95": [
+        53.11666996960446,
+        54.764499772068255
+      ],
+      "all_rounds_gt_1": true,
+      "contig_dram_util_median": 100.0,
+      "strided_dram_util_median": 100.0
+    }
+  }
+}
